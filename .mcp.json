@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "feeef": {
+      "type": "http",
+      "url": "https://mcp.feeef.org/mcp"
+    }
+  }
+}

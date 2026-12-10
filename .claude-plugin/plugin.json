@@ -1,0 +1,20 @@
+{
+  "name": "feeef",
+  "version": "1.0.0",
+  "description": "Run your Feeef store from Claude: products, orders, shipping, storefront template, inventory, finance, team pay, reviews and AI images.",
+  "author": {
+    "name": "Feeef",
+    "url": "https://feeef.org"
+  },
+  "homepage": "https://feeef.dev",
+  "keywords": [
+    "feeef",
+    "ecommerce",
+    "cod",
+    "algeria",
+    "mcp",
+    "store"
+  ],
+  "privacyPolicyUrl": "https://feeef.org/privacy",
+  "license": "MIT"
+}
