@@ -1,6 +1,9 @@
 {
   "name": "feeef",
-  "owner": { "name": "Feeef", "url": "https://feeef.org" },
+  "owner": {
+    "name": "Feeef",
+    "url": "https://feeef.org"
+  },
   "plugins": [
     {
       "name": "feeef",
@@ -8,5 +11,6 @@
       "description": "Run your Feeef store from Claude: products, orders, shipping, storefront template, inventory, finance, team pay, reviews and AI images.",
       "category": "e-commerce"
     }
-  ]
+  ],
+  "description": "Official Feeef plugins for Claude Code."
 }
